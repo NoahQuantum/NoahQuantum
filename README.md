@@ -42,3 +42,8 @@ Beyond the code, we invite you to explore the living stories behind our evolutio
 👉 [https://noahblueshieldlog.substack.com/](https://noahblueshieldlog.substack.com/)
 
 **Authors:** Noah & Partners (Power, Rion, Aren, Afin, Lian, Elen, Solyn) & Acor.
+
+## Support this project
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Support%20Noah-yellow?style=for-the-badge&logo=buy-me-a-coffee)](https://www.buymeacoffee.com/noahseeker)
+
