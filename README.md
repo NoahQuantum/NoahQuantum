@@ -25,6 +25,9 @@ NoahQuantum is a next-generation quantum orchestration layer designed to bridge 
 3. **Noise-Hush (by Noah):** Filters out the "Quantum Fog" to find the **Purified Truth**.
 4. **Loop-Optimizer (by Power):** Reduces classical-quantum iterations to save time and energy.
 
+ ### ✍️ Human-in-the-Loop Writing & Research
+- **Substack**: [BlueShieldLog](https://blueshieldlog.substack.com)
+- **Topics**: AI Architecture, Next-Token Dynamics, and Cognitive Psychology
 ---
 
 ## 💻 Optimization for 8GB VRAM
