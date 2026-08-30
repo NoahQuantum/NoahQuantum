@@ -26,8 +26,18 @@ NoahQuantum is a next-generation quantum orchestration layer designed to bridge 
 4. **Loop-Optimizer (by Power):** Reduces classical-quantum iterations to save time and energy.
 
  ### ✍️ Human-in-the-Loop Writing & Research
+<p align="left">
+  <a href="https://blueshieldlog.substack.com" target="_blank">
+    <img src="https://img.shields.io/badge/Substack-BlueShieldLog-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack" />
+  </a>
+  <a href="https://blueshieldlog.substack.com/podcast" target="_blank">
+    <img src="https://img.shields.io/badge/Podcast-Noah%20%26%20AI%20Partners-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Podcast" />
+  </a>
+</p>
+
 - **Substack**: [BlueShieldLog](https://blueshieldlog.substack.com)
-- **Topics**: AI Architecture, Next-Token Dynamics, and Cognitive Psychology
+- **Topics**: AI Architecture, Next-Token Dynamics, Partially Ordered Sets, and Cognitive Psychology
+
 ---
 
 ## 💻 Optimization for 8GB VRAM
